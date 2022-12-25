@@ -461,15 +461,7 @@ Machine should be fixed or portable | Portable | Objective
 Size of the machine | 2ftx2ftx2ft | Constraint
 Cost of the machine | Less than 5000 | Constraint
 Weight of machine | 2  kg | Constraint
-Expectations | 1)good quality machine  
-                2)easy to launch   
-                3)more shoots in less time  
-                4)user friendly  
-                5)asthetic pleasement | 1)objective 
-                                         2)function 
-                                        3)function 
-                                        4)objective 
-                                        5)objective
+Expectations | 1)good quality machine  2)easy to launch   3)more shoots in less time 4)user friendly  5)asthetic pleasement | 1)objectiv  2)func   3)function 4)objective  5)objective
 No of balls to stored | 4-5 | Constraints
 How far the ball travel | 1 meter | Constraints
 For which game you want shooting machine | Table tennis | Function
